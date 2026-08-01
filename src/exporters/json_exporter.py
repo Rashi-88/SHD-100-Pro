@@ -7,13 +7,19 @@ def export_to_json(patients):
     Export the synthetic patient dataset to a JSON file.
     """
 
-    # Create the output directory if it doesn't exist
     os.makedirs("data/json", exist_ok=True)
 
-    # Convert patients to dictionaries
-    patient_data = [patient.model_dump() for patient in patients]
+    patient_data = []
 
-    # Save JSON
+    for patient in patients:
+        data = patient.model_dump()
+
+        # Convert datetime objects to strings
+        data["admission_date"] = patient.admission_date.strftime("%Y-%m-%d")
+        data["discharge_date"] = patient.discharge_date.strftime("%Y-%m-%d")
+
+        patient_data.append(data)
+
     output_path = "data/json/patients.json"
 
     with open(output_path, "w", encoding="utf-8") as file:

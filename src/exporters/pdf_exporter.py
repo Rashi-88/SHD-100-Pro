@@ -14,12 +14,11 @@ def export_patient_pdf(patient):
     output_path = f"data/pdf/{patient.patient_id}.pdf"
 
     doc = SimpleDocTemplate(output_path)
-
     styles = getSampleStyleSheet()
 
     story = []
 
-    # Hospital Header
+    # Header
     story.append(
         Paragraph(f"<b>{patient.hospital.upper()}</b>", styles["Title"])
     )
@@ -39,6 +38,18 @@ def export_patient_pdf(patient):
     story.append(Paragraph(f"Hospital: {patient.hospital}", styles["Normal"]))
     story.append(Paragraph(f"Department: {patient.department}", styles["Normal"]))
     story.append(Paragraph(f"Attending Physician: {patient.attending_physician}", styles["Normal"]))
+    story.append(Paragraph("<br/>", styles["Normal"]))
+
+    # Admission Details
+    story.append(Paragraph("<b>ADMISSION DETAILS</b>", styles["Heading2"]))
+
+    admission = patient.admission_date.strftime("%d-%b-%Y")
+    discharge = patient.discharge_date.strftime("%d-%b-%Y")
+    stay = (patient.discharge_date - patient.admission_date).days
+
+    story.append(Paragraph(f"Admission Date: {admission}", styles["Normal"]))
+    story.append(Paragraph(f"Discharge Date: {discharge}", styles["Normal"]))
+    story.append(Paragraph(f"Length of Stay: {stay} days", styles["Normal"]))
     story.append(Paragraph("<br/>", styles["Normal"]))
 
     # Clinical Information

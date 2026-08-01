@@ -1,3 +1,7 @@
+from src.generators.date_generator import (
+    generate_admission_date,
+    generate_discharge_date,
+)
 from src.generators.demographics_generator import (
     generate_age,
     generate_first_name,
@@ -22,12 +26,16 @@ def generate_patient() -> Patient:
     Generate one synthetic patient.
     """
 
-    # Generate values once so they stay consistent
+    # Generate dependent values first
     gender = generate_gender()
     department = generate_department()
 
+    admission_date = generate_admission_date()
+    discharge_date = generate_discharge_date(admission_date)
+
     patient = Patient(
         patient_id=patient_id_generator.generate(),
+
         first_name=generate_first_name(gender),
         last_name=generate_last_name(),
         age=generate_age(),
@@ -36,6 +44,9 @@ def generate_patient() -> Patient:
         hospital=generate_hospital(),
         department=department,
         attending_physician=generate_doctor(department),
+
+        admission_date=admission_date,
+        discharge_date=discharge_date,
 
         primary_diagnosis=generate_diagnosis(department),
     )
