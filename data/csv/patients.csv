@@ -1,0 +1,101 @@
+patient_id,first_name,last_name,age,gender,hospital,department,attending_physician,primary_diagnosis
+SHD0001,Rachel,Parsons,82,Female,University Hospital,Respiratory Medicine,Dr. Michael Brown,Pneumonia
+SHD0002,Darrell,Pratt,62,Male,Central Healthcare Institute,Neurology,Dr. David Chen,Epilepsy
+SHD0003,Curtis,Burgess,86,Male,Central Healthcare Institute,Emergency Medicine,Dr. Ava Thompson,Sepsis
+SHD0004,Sara,Rodriguez,60,Female,Central Healthcare Institute,Endocrinology,Dr. Sophia Green,Hyperthyroidism
+SHD0005,Tammy,Hughes,70,Female,St. Mary's Medical Center,Emergency Medicine,Dr. Ava Thompson,Syncope
+SHD0006,Matthew,Lewis,71,Male,University Hospital,Endocrinology,Dr. Sophia Green,Hyperthyroidism
+SHD0007,Rhonda,Johnson,36,Female,Riverside Hospital,Emergency Medicine,Dr. Ava Thompson,Acute Kidney Injury
+SHD0008,Gregory,Roberson,43,Male,City General Hospital,Emergency Medicine,Dr. Benjamin Hall,Chest Pain
+SHD0009,Jennifer,Alvarado,61,Female,Riverside Hospital,Cardiology,Dr. James Carter,Stable Angina
+SHD0010,Gene,Richardson,64,Male,St. Mary's Medical Center,Endocrinology,Dr. Sophia Green,Hyperthyroidism
+SHD0011,Laura,Jackson,64,Female,Central Healthcare Institute,Cardiology,Dr. James Carter,Atrial Fibrillation
+SHD0012,Gregory,Austin,69,Male,Riverside Hospital,Endocrinology,Dr. Ethan Walker,Diabetic Ketoacidosis
+SHD0013,Erica,Stevens,61,Female,University Hospital,Endocrinology,Dr. Sophia Green,Diabetic Ketoacidosis
+SHD0014,Cassandra,Kirk,79,Female,City General Hospital,Endocrinology,Dr. Sophia Green,Diabetic Ketoacidosis
+SHD0015,Christopher,Edwards,53,Male,Central Healthcare Institute,Cardiology,Dr. James Carter,NSTEMI
+SHD0016,Breanna,Turner,87,Female,City General Hospital,Neurology,Dr. David Chen,Ischemic Stroke
+SHD0017,Claire,Oliver,85,Female,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,Pulmonary Embolism
+SHD0018,Eric,Erickson,36,Male,Riverside Hospital,Respiratory Medicine,Dr. Olivia Taylor,Asthma
+SHD0019,Amanda,Mcdaniel,32,Female,University Hospital,Emergency Medicine,Dr. Benjamin Hall,Acute Kidney Injury
+SHD0020,Mariah,Campbell,74,Female,University Hospital,Endocrinology,Dr. Ethan Walker,Type 2 Diabetes
+SHD0021,Adam,Johnson,33,Male,St. Mary's Medical Center,Emergency Medicine,Dr. Ava Thompson,Chest Pain
+SHD0022,Tommy,Jones,49,Male,Central Healthcare Institute,Neurology,Dr. David Chen,Migraine
+SHD0023,Charles,Kim,83,Male,University Hospital,Respiratory Medicine,Dr. Michael Brown,Asthma
+SHD0024,Kathleen,Anderson,32,Female,St. Mary's Medical Center,Emergency Medicine,Dr. Benjamin Hall,Chest Pain
+SHD0025,Arthur,Campos,35,Male,Riverside Hospital,Endocrinology,Dr. Ethan Walker,Hyperthyroidism
+SHD0026,Jessica,Rose,31,Female,Central Healthcare Institute,Cardiology,Dr. James Carter,Atrial Fibrillation
+SHD0027,Tristan,Friedman,54,Male,St. Mary's Medical Center,Endocrinology,Dr. Ethan Walker,Hyperthyroidism
+SHD0028,Joe,Rogers,59,Male,University Hospital,Emergency Medicine,Dr. Benjamin Hall,Acute Kidney Injury
+SHD0029,Maria,Castillo,87,Female,Central Healthcare Institute,Respiratory Medicine,Dr. Michael Brown,Pneumonia
+SHD0030,Andrew,Moore,36,Male,University Hospital,Endocrinology,Dr. Ethan Walker,Diabetic Ketoacidosis
+SHD0031,Scott,Lopez,42,Male,Central Healthcare Institute,Neurology,Dr. Emily Wilson,Migraine
+SHD0032,Theresa,Gonzales,73,Female,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,Pulmonary Embolism
+SHD0033,Brittany,Barrett,59,Female,Central Healthcare Institute,Cardiology,Dr. Sarah Mitchell,Stable Angina
+SHD0034,Michael,Welch,82,Male,Central Healthcare Institute,Cardiology,Dr. Sarah Mitchell,Heart Failure
+SHD0035,Gabriela,Brown,84,Female,Riverside Hospital,Endocrinology,Dr. Ethan Walker,Diabetic Ketoacidosis
+SHD0036,Barry,Sharp,33,Male,Riverside Hospital,Cardiology,Dr. Sarah Mitchell,Stable Angina
+SHD0037,Paul,Ramirez,64,Male,University Hospital,Neurology,Dr. Emily Wilson,Transient Ischemic Attack
+SHD0038,Lindsay,Kramer,42,Female,Riverside Hospital,Emergency Medicine,Dr. Benjamin Hall,Chest Pain
+SHD0039,Lisa,Martin,74,Female,St. Mary's Medical Center,Endocrinology,Dr. Ethan Walker,Hyperthyroidism
+SHD0040,Sarah,Harvey,80,Female,City General Hospital,Respiratory Medicine,Dr. Michael Brown,COPD Exacerbation
+SHD0041,Heidi,Lewis,55,Female,City General Hospital,Emergency Medicine,Dr. Ava Thompson,Sepsis
+SHD0042,Alfred,Howell,43,Male,City General Hospital,Cardiology,Dr. Sarah Mitchell,Stable Angina
+SHD0043,David,Montgomery,38,Male,City General Hospital,Respiratory Medicine,Dr. Michael Brown,COPD Exacerbation
+SHD0044,Jennifer,Briggs,84,Female,City General Hospital,Emergency Medicine,Dr. Benjamin Hall,Syncope
+SHD0045,Robert,Soto,40,Male,Riverside Hospital,Respiratory Medicine,Dr. Olivia Taylor,COPD Exacerbation
+SHD0046,Chase,Calderon,60,Male,University Hospital,Emergency Medicine,Dr. Ava Thompson,Chest Pain
+SHD0047,Laura,Brown,84,Female,City General Hospital,Neurology,Dr. David Chen,Ischemic Stroke
+SHD0048,Heather,Robinson,42,Female,Riverside Hospital,Emergency Medicine,Dr. Ava Thompson,Syncope
+SHD0049,Christopher,Leonard,61,Male,Riverside Hospital,Neurology,Dr. David Chen,Migraine
+SHD0050,Michael,Cole,81,Male,City General Hospital,Cardiology,Dr. James Carter,NSTEMI
+SHD0051,Robert,Garcia,43,Male,St. Mary's Medical Center,Neurology,Dr. David Chen,Migraine
+SHD0052,Laura,Bradshaw,33,Female,University Hospital,Emergency Medicine,Dr. Ava Thompson,Syncope
+SHD0053,Wendy,Thompson,83,Female,Riverside Hospital,Neurology,Dr. David Chen,Epilepsy
+SHD0054,Devin,Walker,62,Male,Riverside Hospital,Neurology,Dr. David Chen,Epilepsy
+SHD0055,Kelly,Woods,56,Female,St. Mary's Medical Center,Emergency Medicine,Dr. Ava Thompson,Sepsis
+SHD0056,Daniel,Scott,87,Male,City General Hospital,Cardiology,Dr. James Carter,Acute Inferior STEMI
+SHD0057,Melanie,Pearson,86,Female,Central Healthcare Institute,Respiratory Medicine,Dr. Olivia Taylor,Pulmonary Embolism
+SHD0058,Connor,Walker,79,Male,Riverside Hospital,Endocrinology,Dr. Ethan Walker,Diabetic Ketoacidosis
+SHD0059,Robert,Garcia,64,Male,University Hospital,Cardiology,Dr. Sarah Mitchell,NSTEMI
+SHD0060,Christopher,Duke,64,Male,City General Hospital,Cardiology,Dr. Sarah Mitchell,Stable Angina
+SHD0061,Robert,Smith,66,Male,Riverside Hospital,Endocrinology,Dr. Ethan Walker,Hypothyroidism
+SHD0062,Shannon,Leach,83,Female,Riverside Hospital,Neurology,Dr. David Chen,Transient Ischemic Attack
+SHD0063,Megan,Meyer,49,Female,City General Hospital,Cardiology,Dr. Sarah Mitchell,Heart Failure
+SHD0064,Amy,Wood,72,Female,St. Mary's Medical Center,Respiratory Medicine,Dr. Olivia Taylor,COPD Exacerbation
+SHD0065,Steven,Cruz,60,Male,Central Healthcare Institute,Endocrinology,Dr. Sophia Green,Hypothyroidism
+SHD0066,Bob,Butler,70,Male,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,COPD Exacerbation
+SHD0067,Miguel,Adams,66,Male,Central Healthcare Institute,Neurology,Dr. David Chen,Epilepsy
+SHD0068,Jasmine,Terrell,44,Female,University Hospital,Respiratory Medicine,Dr. Olivia Taylor,Pneumonia
+SHD0069,Alison,Taylor,65,Female,City General Hospital,Cardiology,Dr. James Carter,Atrial Fibrillation
+SHD0070,Rodney,Lindsey,52,Male,Central Healthcare Institute,Emergency Medicine,Dr. Ava Thompson,Acute Kidney Injury
+SHD0071,Robert,Phillips,81,Male,St. Mary's Medical Center,Endocrinology,Dr. Sophia Green,Hypothyroidism
+SHD0072,Alan,Olsen,43,Male,Central Healthcare Institute,Respiratory Medicine,Dr. Olivia Taylor,Asthma
+SHD0073,Yvette,Bell,30,Female,St. Mary's Medical Center,Emergency Medicine,Dr. Benjamin Hall,Acute Kidney Injury
+SHD0074,Mark,Rhodes,39,Male,City General Hospital,Neurology,Dr. Emily Wilson,Migraine
+SHD0075,Wanda,Ford,37,Female,University Hospital,Respiratory Medicine,Dr. Michael Brown,Asthma
+SHD0076,Derek,Porter,88,Male,Riverside Hospital,Neurology,Dr. Emily Wilson,Migraine
+SHD0077,Mary,Richards,46,Female,St. Mary's Medical Center,Respiratory Medicine,Dr. Michael Brown,COPD Exacerbation
+SHD0078,Whitney,Shepard,64,Female,Riverside Hospital,Respiratory Medicine,Dr. Olivia Taylor,COPD Exacerbation
+SHD0079,Emily,Wood,40,Female,University Hospital,Respiratory Medicine,Dr. Michael Brown,COPD Exacerbation
+SHD0080,Tracy,Kelly,61,Female,University Hospital,Cardiology,Dr. James Carter,Acute Inferior STEMI
+SHD0081,Patricia,Mccoy,81,Female,St. Mary's Medical Center,Neurology,Dr. Emily Wilson,Ischemic Stroke
+SHD0082,Thomas,Kennedy,32,Male,Central Healthcare Institute,Respiratory Medicine,Dr. Michael Brown,Asthma
+SHD0083,Patrick,Harper,46,Male,University Hospital,Neurology,Dr. Emily Wilson,Ischemic Stroke
+SHD0084,Caitlin,Kramer,53,Female,Riverside Hospital,Cardiology,Dr. James Carter,Stable Angina
+SHD0085,Amy,Howard,82,Female,City General Hospital,Cardiology,Dr. James Carter,Stable Angina
+SHD0086,Debra,Anderson,81,Female,Central Healthcare Institute,Cardiology,Dr. Sarah Mitchell,Acute Inferior STEMI
+SHD0087,Brad,Mercado,39,Male,Central Healthcare Institute,Neurology,Dr. David Chen,Migraine
+SHD0088,Eric,Hughes,89,Male,Riverside Hospital,Neurology,Dr. David Chen,Ischemic Stroke
+SHD0089,Jodi,Williams,62,Female,University Hospital,Endocrinology,Dr. Sophia Green,Hypothyroidism
+SHD0090,Willie,Ochoa,88,Male,University Hospital,Cardiology,Dr. James Carter,Heart Failure
+SHD0091,Wendy,Arias,40,Female,City General Hospital,Neurology,Dr. Emily Wilson,Ischemic Stroke
+SHD0092,Frank,Morales,76,Male,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,Pneumonia
+SHD0093,Cody,Randolph,30,Male,Riverside Hospital,Cardiology,Dr. Sarah Mitchell,Atrial Fibrillation
+SHD0094,William,Parrish,66,Male,University Hospital,Endocrinology,Dr. Sophia Green,Diabetic Ketoacidosis
+SHD0095,Bradley,Logan,51,Male,City General Hospital,Emergency Medicine,Dr. Ava Thompson,Syncope
+SHD0096,Stephen,Hansen,39,Male,City General Hospital,Neurology,Dr. Emily Wilson,Transient Ischemic Attack
+SHD0097,Samuel,Francis,38,Male,St. Mary's Medical Center,Neurology,Dr. Emily Wilson,Transient Ischemic Attack
+SHD0098,Jacqueline,Perry,86,Female,Riverside Hospital,Endocrinology,Dr. Ethan Walker,Diabetic Ketoacidosis
+SHD0099,Jeremy,Nguyen,75,Male,Central Healthcare Institute,Endocrinology,Dr. Sophia Green,Hypothyroidism
+SHD0100,Lisa,Mathis,39,Female,University Hospital,Emergency Medicine,Dr. Ava Thompson,Chest Pain
