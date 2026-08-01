@@ -1,3 +1,4 @@
+from src.generators.chief_complaint_generator import generate_chief_complaint
 from src.generators.date_generator import (
     generate_admission_date,
     generate_discharge_date,
@@ -14,10 +15,10 @@ from src.generators.hospital_generator import (
     generate_doctor,
     generate_hospital,
 )
+from src.generators.medication_generator import generate_medications
 from src.generators.patient_id_generator import PatientIDGenerator
 from src.models.patient import Patient
 
-# Create one Patient ID generator
 patient_id_generator = PatientIDGenerator()
 
 
@@ -26,12 +27,15 @@ def generate_patient() -> Patient:
     Generate one synthetic patient.
     """
 
-    # Generate dependent values first
     gender = generate_gender()
     department = generate_department()
 
     admission_date = generate_admission_date()
     discharge_date = generate_discharge_date(admission_date)
+
+    diagnosis = generate_diagnosis(department)
+    chief_complaint = generate_chief_complaint(diagnosis)
+    medications = generate_medications(diagnosis)
 
     patient = Patient(
         patient_id=patient_id_generator.generate(),
@@ -48,7 +52,10 @@ def generate_patient() -> Patient:
         admission_date=admission_date,
         discharge_date=discharge_date,
 
-        primary_diagnosis=generate_diagnosis(department),
+        chief_complaint=chief_complaint,
+        primary_diagnosis=diagnosis,
+
+        medications=medications,
     )
 
     return patient

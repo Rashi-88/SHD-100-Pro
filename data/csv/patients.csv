@@ -1,101 +1,101 @@
-patient_id,first_name,last_name,age,gender,hospital,department,attending_physician,admission_date,discharge_date,primary_diagnosis
-SHD0001,Jessica,Hughes,52,Female,Riverside Hospital,Emergency Medicine,Dr. Benjamin Hall,2026-02-20 20:23:53.650521,2026-02-22 20:23:53.650521,Sepsis
-SHD0002,Patrick,Jones,55,Male,St. Mary's Medical Center,Respiratory Medicine,Dr. Olivia Taylor,2025-11-04 20:23:53.650521,2025-11-13 20:23:53.650521,Pneumonia
-SHD0003,John,Wood,72,Male,University Hospital,Cardiology,Dr. Sarah Mitchell,2025-09-16 20:23:53.650521,2025-09-21 20:23:53.650521,NSTEMI
-SHD0004,Sarah,Cervantes,82,Female,University Hospital,Cardiology,Dr. James Carter,2026-06-28 20:23:53.650521,2026-07-05 20:23:53.650521,Atrial Fibrillation
-SHD0005,Andrew,Lucas,57,Male,Central Healthcare Institute,Neurology,Dr. David Chen,2025-11-17 20:23:53.650521,2025-11-22 20:23:53.650521,Migraine
-SHD0006,Katherine,Johnson,39,Female,City General Hospital,Emergency Medicine,Dr. Ava Thompson,2026-04-26 20:23:53.650521,2026-05-05 20:23:53.650521,Syncope
-SHD0007,Ronald,Ellis,71,Male,University Hospital,Neurology,Dr. Emily Wilson,2026-04-24 20:23:53.655977,2026-05-01 20:23:53.655977,Ischemic Stroke
-SHD0008,Cameron,Grant,75,Male,Riverside Hospital,Emergency Medicine,Dr. Benjamin Hall,2026-04-11 20:23:53.655977,2026-04-15 20:23:53.655977,Sepsis
-SHD0009,Jesse,Fletcher,86,Male,Central Healthcare Institute,Emergency Medicine,Dr. Benjamin Hall,2026-02-25 20:23:53.655977,2026-03-04 20:23:53.655977,Acute Kidney Injury
-SHD0010,Barry,Brown,82,Male,City General Hospital,Emergency Medicine,Dr. Ava Thompson,2026-02-19 20:23:53.655977,2026-03-01 20:23:53.655977,Acute Kidney Injury
-SHD0011,Robert,Patterson,84,Male,City General Hospital,Cardiology,Dr. Sarah Mitchell,2026-01-13 20:23:53.655977,2026-01-16 20:23:53.655977,Atrial Fibrillation
-SHD0012,Joseph,Robinson,31,Male,Riverside Hospital,Emergency Medicine,Dr. Benjamin Hall,2025-09-20 20:23:53.655977,2025-09-29 20:23:53.655977,Acute Kidney Injury
-SHD0013,Steven,Acevedo,85,Male,St. Mary's Medical Center,Endocrinology,Dr. Sophia Green,2026-05-19 20:23:53.655977,2026-05-23 20:23:53.655977,Diabetic Ketoacidosis
-SHD0014,Jason,Lewis,69,Male,University Hospital,Cardiology,Dr. Sarah Mitchell,2025-12-28 20:23:53.655977,2026-01-05 20:23:53.655977,Acute Inferior STEMI
-SHD0015,Joseph,Smith,86,Male,University Hospital,Neurology,Dr. David Chen,2025-09-11 20:23:53.655977,2025-09-17 20:23:53.655977,Transient Ischemic Attack
-SHD0016,Danny,Young,57,Male,City General Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-07-20 20:23:53.655977,2026-07-24 20:23:53.655977,Pulmonary Embolism
-SHD0017,James,Wallace,60,Male,St. Mary's Medical Center,Neurology,Dr. Emily Wilson,2025-10-30 20:23:53.655977,2025-11-04 20:23:53.655977,Transient Ischemic Attack
-SHD0018,Ronald,Lewis,83,Male,City General Hospital,Emergency Medicine,Dr. Ava Thompson,2025-09-02 20:23:53.655977,2025-09-04 20:23:53.655977,Syncope
-SHD0019,Janet,Henderson,89,Female,Central Healthcare Institute,Emergency Medicine,Dr. Ava Thompson,2026-07-27 20:23:53.655977,2026-07-31 20:23:53.655977,Syncope
-SHD0020,Jeremy,Gardner,62,Male,University Hospital,Neurology,Dr. Emily Wilson,2026-07-30 20:23:53.655977,2026-08-09 20:23:53.655977,Migraine
-SHD0021,Keith,Parker,41,Male,St. Mary's Medical Center,Neurology,Dr. Emily Wilson,2026-06-27 20:23:53.655977,2026-07-06 20:23:53.655977,Migraine
-SHD0022,Daniel,Ibarra,53,Male,Central Healthcare Institute,Endocrinology,Dr. Sophia Green,2026-02-25 20:23:53.655977,2026-03-05 20:23:53.655977,Hyperthyroidism
-SHD0023,Lisa,Strong,78,Female,City General Hospital,Respiratory Medicine,Dr. Olivia Taylor,2025-11-04 20:23:53.655977,2025-11-07 20:23:53.655977,Pneumonia
-SHD0024,Wayne,Chambers,67,Male,City General Hospital,Emergency Medicine,Dr. Ava Thompson,2025-09-19 20:23:53.655977,2025-09-26 20:23:53.655977,Acute Kidney Injury
-SHD0025,Haley,White,36,Female,St. Mary's Medical Center,Emergency Medicine,Dr. Ava Thompson,2026-06-26 20:23:53.655977,2026-07-05 20:23:53.655977,Syncope
-SHD0026,Angela,Young,45,Female,Central Healthcare Institute,Endocrinology,Dr. Sophia Green,2025-09-21 20:23:53.655977,2025-09-27 20:23:53.655977,Hyperthyroidism
-SHD0027,Kevin,Moore,47,Male,St. Mary's Medical Center,Cardiology,Dr. James Carter,2026-05-30 20:23:53.655977,2026-06-01 20:23:53.655977,Heart Failure
-SHD0028,Todd,Pearson,69,Male,Riverside Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-02-01 20:23:53.655977,2026-02-09 20:23:53.655977,Asthma
-SHD0029,Bradley,Guzman,77,Male,St. Mary's Medical Center,Cardiology,Dr. Sarah Mitchell,2026-04-17 20:23:53.655977,2026-04-21 20:23:53.655977,NSTEMI
-SHD0030,Raymond,Duke,44,Male,City General Hospital,Endocrinology,Dr. Sophia Green,2026-07-14 20:23:53.655977,2026-07-24 20:23:53.655977,Hypothyroidism
-SHD0031,Amanda,Wilson,56,Female,City General Hospital,Emergency Medicine,Dr. Ava Thompson,2026-07-12 20:23:53.655977,2026-07-17 20:23:53.655977,Chest Pain
-SHD0032,Steven,Parks,56,Male,Riverside Hospital,Neurology,Dr. Emily Wilson,2025-10-03 20:23:53.655977,2025-10-09 20:23:53.655977,Migraine
-SHD0033,Ricky,Matthews,79,Male,St. Mary's Medical Center,Cardiology,Dr. Sarah Mitchell,2025-09-02 20:23:53.655977,2025-09-10 20:23:53.655977,Stable Angina
-SHD0034,Colleen,White,32,Female,City General Hospital,Cardiology,Dr. James Carter,2026-06-24 20:23:53.655977,2026-07-04 20:23:53.655977,NSTEMI
-SHD0035,Jeremiah,Powers,77,Male,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,2025-09-11 20:23:53.655977,2025-09-17 20:23:53.655977,Asthma
-SHD0036,Sophia,Gonzalez,81,Female,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,2026-03-12 20:23:53.655977,2026-03-20 20:23:53.655977,Asthma
-SHD0037,Christina,Harper,89,Female,Central Healthcare Institute,Neurology,Dr. Emily Wilson,2026-04-15 20:23:53.655977,2026-04-21 20:23:53.655977,Ischemic Stroke
-SHD0038,Alexander,Nichols,69,Male,Riverside Hospital,Neurology,Dr. David Chen,2025-08-11 20:23:53.655977,2025-08-19 20:23:53.655977,Migraine
-SHD0039,Timothy,Quinn,63,Male,University Hospital,Emergency Medicine,Dr. Benjamin Hall,2026-06-12 20:23:53.655977,2026-06-18 20:23:53.655977,Sepsis
-SHD0040,Amanda,Mosley,30,Female,Central Healthcare Institute,Cardiology,Dr. Sarah Mitchell,2026-06-23 20:23:53.655977,2026-06-26 20:23:53.655977,Heart Failure
-SHD0041,Maria,Nguyen,48,Female,Riverside Hospital,Endocrinology,Dr. Ethan Walker,2025-11-21 20:23:53.655977,2025-11-30 20:23:53.655977,Hyperthyroidism
-SHD0042,Sabrina,Bass,45,Female,City General Hospital,Cardiology,Dr. James Carter,2025-08-19 20:23:53.655977,2025-08-21 20:23:53.655977,Atrial Fibrillation
-SHD0043,Brittney,Oliver,31,Female,University Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-05-12 20:23:53.655977,2026-05-17 20:23:53.655977,Pneumonia
-SHD0044,Melissa,Ward,82,Female,Central Healthcare Institute,Endocrinology,Dr. Sophia Green,2026-06-13 20:23:53.655977,2026-06-17 20:23:53.655977,Hypothyroidism
-SHD0045,James,Harrison,43,Male,St. Mary's Medical Center,Endocrinology,Dr. Sophia Green,2025-08-05 20:23:53.655977,2025-08-10 20:23:53.655977,Hypothyroidism
-SHD0046,Timothy,Davis,51,Male,City General Hospital,Endocrinology,Dr. Sophia Green,2025-11-17 20:23:53.655977,2025-11-24 20:23:53.655977,Hyperthyroidism
-SHD0047,Cory,Branch,61,Male,City General Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-06-06 20:23:53.655977,2026-06-13 20:23:53.655977,Asthma
-SHD0048,Jesse,Simon,63,Male,Central Healthcare Institute,Emergency Medicine,Dr. Benjamin Hall,2026-02-16 20:23:53.655977,2026-02-19 20:23:53.655977,Acute Kidney Injury
-SHD0049,Scott,Cummings,80,Male,Riverside Hospital,Neurology,Dr. David Chen,2026-07-22 20:23:53.655977,2026-07-29 20:23:53.655977,Ischemic Stroke
-SHD0050,Kevin,Friedman,71,Male,University Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-01-25 20:23:53.655977,2026-01-31 20:23:53.655977,Pulmonary Embolism
-SHD0051,Vanessa,Jones,61,Female,Riverside Hospital,Emergency Medicine,Dr. Benjamin Hall,2025-12-26 20:23:53.655977,2026-01-03 20:23:53.655977,Syncope
-SHD0052,Lindsey,George,40,Female,St. Mary's Medical Center,Emergency Medicine,Dr. Ava Thompson,2026-01-13 20:23:53.655977,2026-01-16 20:23:53.655977,Syncope
-SHD0053,Barbara,Yang,80,Female,Riverside Hospital,Endocrinology,Dr. Ethan Walker,2026-05-29 20:23:53.655977,2026-06-04 20:23:53.655977,Type 2 Diabetes
-SHD0054,Melissa,Harris,78,Female,City General Hospital,Endocrinology,Dr. Ethan Walker,2026-04-08 20:23:53.655977,2026-04-16 20:23:53.655977,Hypothyroidism
-SHD0055,Justin,Green,31,Male,Riverside Hospital,Endocrinology,Dr. Ethan Walker,2025-11-29 20:23:53.655977,2025-12-09 20:23:53.655977,Diabetic Ketoacidosis
-SHD0056,Marissa,Underwood,85,Female,St. Mary's Medical Center,Respiratory Medicine,Dr. Michael Brown,2026-07-31 20:23:53.655977,2026-08-08 20:23:53.655977,Pneumonia
-SHD0057,Kelsey,Boyd,76,Female,City General Hospital,Neurology,Dr. David Chen,2026-02-07 20:23:53.655977,2026-02-10 20:23:53.655977,Migraine
-SHD0058,Morgan,Webb,71,Female,Central Healthcare Institute,Emergency Medicine,Dr. Benjamin Hall,2025-09-03 20:23:53.655977,2025-09-05 20:23:53.655977,Syncope
-SHD0059,Kathryn,Watson,77,Female,City General Hospital,Cardiology,Dr. James Carter,2025-11-25 20:23:53.655977,2025-12-04 20:23:53.655977,Heart Failure
-SHD0060,Anna,Martinez,47,Female,Riverside Hospital,Endocrinology,Dr. Sophia Green,2026-01-27 20:23:53.655977,2026-02-01 20:23:53.655977,Type 2 Diabetes
-SHD0061,James,Malone,35,Male,Riverside Hospital,Endocrinology,Dr. Ethan Walker,2025-11-06 20:23:53.655977,2025-11-13 20:23:53.655977,Hyperthyroidism
-SHD0062,Amy,Harris,62,Female,Central Healthcare Institute,Emergency Medicine,Dr. Ava Thompson,2025-09-24 20:23:53.655977,2025-10-01 20:23:53.655977,Chest Pain
-SHD0063,Kathy,Sanchez,82,Female,Riverside Hospital,Cardiology,Dr. Sarah Mitchell,2026-06-17 20:23:53.655977,2026-06-24 20:23:53.655977,Stable Angina
-SHD0064,Benjamin,Stewart,32,Male,Central Healthcare Institute,Endocrinology,Dr. Sophia Green,2026-03-05 20:23:53.655977,2026-03-08 20:23:53.655977,Hyperthyroidism
-SHD0065,Robert,Braun,69,Male,University Hospital,Cardiology,Dr. James Carter,2025-08-17 20:23:53.655977,2025-08-25 20:23:53.655977,Stable Angina
-SHD0066,Victor,Woods,31,Male,University Hospital,Neurology,Dr. Emily Wilson,2025-11-16 20:23:53.655977,2025-11-25 20:23:53.655977,Ischemic Stroke
-SHD0067,Scott,Gill,79,Male,University Hospital,Cardiology,Dr. Sarah Mitchell,2025-08-05 20:23:53.655977,2025-08-08 20:23:53.655977,Stable Angina
-SHD0068,Matthew,Taylor,63,Male,Riverside Hospital,Respiratory Medicine,Dr. Olivia Taylor,2025-08-11 20:23:53.655977,2025-08-20 20:23:53.655977,COPD Exacerbation
-SHD0069,Terry,Rubio,48,Male,Riverside Hospital,Endocrinology,Dr. Ethan Walker,2026-07-15 20:23:53.655977,2026-07-24 20:23:53.655977,Hyperthyroidism
-SHD0070,Amanda,Garcia,42,Female,Riverside Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-03-25 20:23:53.655977,2026-04-02 20:23:53.655977,Pneumonia
-SHD0071,Rebecca,Ford,81,Female,University Hospital,Neurology,Dr. Emily Wilson,2025-08-07 20:23:53.655977,2025-08-13 20:23:53.655977,Ischemic Stroke
-SHD0072,Daniel,Morgan,80,Male,City General Hospital,Respiratory Medicine,Dr. Michael Brown,2026-04-11 20:23:53.655977,2026-04-13 20:23:53.655977,Pneumonia
-SHD0073,Lisa,Flowers,77,Female,Central Healthcare Institute,Emergency Medicine,Dr. Benjamin Hall,2025-08-08 20:23:53.655977,2025-08-18 20:23:53.655977,Syncope
-SHD0074,Natalie,Farrell,68,Female,Central Healthcare Institute,Endocrinology,Dr. Ethan Walker,2026-07-07 20:23:53.655977,2026-07-16 20:23:53.655977,Hypothyroidism
-SHD0075,Austin,Cochran,51,Male,Central Healthcare Institute,Neurology,Dr. Emily Wilson,2025-11-23 20:23:53.655977,2025-11-28 20:23:53.655977,Epilepsy
-SHD0076,Paul,Madden,88,Male,University Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-03-04 20:23:53.655977,2026-03-12 20:23:53.655977,Asthma
-SHD0077,Drew,Woods,59,Male,Riverside Hospital,Cardiology,Dr. James Carter,2025-12-14 20:23:53.655977,2025-12-21 20:23:53.655977,Heart Failure
-SHD0078,Nicholas,Morris,83,Male,Central Healthcare Institute,Neurology,Dr. Emily Wilson,2025-12-31 20:23:53.655977,2026-01-10 20:23:53.655977,Epilepsy
-SHD0079,Joseph,Brady,60,Male,Riverside Hospital,Cardiology,Dr. James Carter,2026-03-04 20:23:53.655977,2026-03-09 20:23:53.655977,NSTEMI
-SHD0080,Lisa,Garcia,49,Female,City General Hospital,Endocrinology,Dr. Ethan Walker,2026-03-18 20:23:53.655977,2026-03-28 20:23:53.655977,Type 2 Diabetes
-SHD0081,Matthew,Shelton,51,Male,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,2026-03-10 20:23:53.655977,2026-03-13 20:23:53.655977,Pneumonia
-SHD0082,Taylor,Osborn,63,Female,St. Mary's Medical Center,Cardiology,Dr. Sarah Mitchell,2025-08-25 20:23:53.655977,2025-08-31 20:23:53.655977,Heart Failure
-SHD0083,Valerie,Blair,56,Female,University Hospital,Emergency Medicine,Dr. Benjamin Hall,2026-01-07 20:23:53.655977,2026-01-12 20:23:53.655977,Syncope
-SHD0084,Benjamin,Harvey,48,Male,University Hospital,Neurology,Dr. David Chen,2026-04-10 20:23:53.655977,2026-04-14 20:23:53.655977,Migraine
-SHD0085,Kimberly,Wolf,78,Female,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,2026-03-26 20:23:53.655977,2026-03-29 20:23:53.655977,COPD Exacerbation
-SHD0086,David,Chung,80,Male,University Hospital,Cardiology,Dr. Sarah Mitchell,2026-03-30 20:23:53.655977,2026-04-06 20:23:53.655977,Stable Angina
-SHD0087,Andrew,Douglas,64,Male,Central Healthcare Institute,Neurology,Dr. Emily Wilson,2026-02-02 20:23:53.655977,2026-02-05 20:23:53.655977,Epilepsy
-SHD0088,Lisa,Williams,85,Female,City General Hospital,Neurology,Dr. David Chen,2025-11-10 20:23:53.655977,2025-11-14 20:23:53.655977,Migraine
-SHD0089,Ronald,Anderson,82,Male,Central Healthcare Institute,Cardiology,Dr. Sarah Mitchell,2025-11-09 20:23:53.655977,2025-11-17 20:23:53.655977,Stable Angina
-SHD0090,Paul,Castro,32,Male,Central Healthcare Institute,Neurology,Dr. David Chen,2026-07-20 20:23:53.655977,2026-07-23 20:23:53.655977,Epilepsy
-SHD0091,Aaron,Smith,87,Male,Central Healthcare Institute,Neurology,Dr. Emily Wilson,2026-05-08 20:23:53.655977,2026-05-16 20:23:53.655977,Ischemic Stroke
-SHD0092,Laura,Bell,77,Female,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,2025-12-19 20:23:53.655977,2025-12-27 20:23:53.655977,Pulmonary Embolism
-SHD0093,Jesse,Anderson,44,Male,Central Healthcare Institute,Emergency Medicine,Dr. Ava Thompson,2026-06-15 20:23:53.655977,2026-06-23 20:23:53.655977,Syncope
-SHD0094,Allison,Wright,79,Female,University Hospital,Emergency Medicine,Dr. Ava Thompson,2026-07-19 20:23:53.655977,2026-07-23 20:23:53.655977,Sepsis
-SHD0095,Francis,Stephens,79,Male,Central Healthcare Institute,Endocrinology,Dr. Ethan Walker,2026-01-07 20:23:53.655977,2026-01-13 20:23:53.655977,Hypothyroidism
-SHD0096,Andrea,Smith,59,Female,University Hospital,Cardiology,Dr. Sarah Mitchell,2026-06-16 20:23:53.655977,2026-06-24 20:23:53.655977,Heart Failure
-SHD0097,Sarah,Hernandez,42,Female,Central Healthcare Institute,Respiratory Medicine,Dr. Michael Brown,2025-11-23 20:23:53.655977,2025-11-25 20:23:53.655977,Asthma
-SHD0098,David,Hubbard,47,Male,Riverside Hospital,Cardiology,Dr. James Carter,2026-07-26 20:23:53.655977,2026-08-05 20:23:53.655977,Acute Inferior STEMI
-SHD0099,John,Johnson,74,Male,City General Hospital,Emergency Medicine,Dr. Benjamin Hall,2026-01-09 20:23:53.666517,2026-01-11 20:23:53.666517,Chest Pain
-SHD0100,Kathryn,Bailey,71,Female,University Hospital,Cardiology,Dr. James Carter,2025-11-29 20:23:53.666517,2025-12-02 20:23:53.666517,Stable Angina
+patient_id,first_name,last_name,age,gender,hospital,department,attending_physician,admission_date,discharge_date,chief_complaint,primary_diagnosis,medications
+SHD0001,Jack,Graves,57,Male,Riverside Hospital,Neurology,Dr. Emily Wilson,2026-06-16 01:13:26.901536,2026-06-24 01:13:26.901536,Sudden weakness on one side,Ischemic Stroke,"['Aspirin 81 mg once daily', 'Atorvastatin 40 mg at night']"
+SHD0002,Andrew,Holmes,82,Male,University Hospital,Emergency Medicine,Dr. Ava Thompson,2026-02-06 01:13:26.901536,2026-02-16 01:13:26.901536,Central chest pain,Chest Pain,['Aspirin 81 mg once daily']
+SHD0003,Jason,Adams,68,Male,Riverside Hospital,Endocrinology,Dr. Sophia Green,2026-01-05 01:13:26.901536,2026-01-10 01:13:26.901536,Palpitations,Hyperthyroidism,['Methimazole 10 mg once daily']
+SHD0004,Trevor,Alexander,85,Male,City General Hospital,Respiratory Medicine,Dr. Michael Brown,2025-10-25 01:13:26.901536,2025-11-02 01:13:26.901536,Difficulty breathing,Asthma,['Salbutamol inhaler']
+SHD0005,Ashley,Jimenez,84,Female,University Hospital,Respiratory Medicine,Dr. Michael Brown,2026-07-27 01:13:26.901536,2026-08-02 01:13:26.901536,Persistent cough,COPD Exacerbation,"['Salbutamol inhaler', 'Prednisolone 40 mg once daily']"
+SHD0006,Abigail,Carter,47,Female,St. Mary's Medical Center,Respiratory Medicine,Dr. Michael Brown,2026-04-14 01:13:26.901536,2026-04-16 01:13:26.901536,Worsening breathlessness,COPD Exacerbation,"['Salbutamol inhaler', 'Prednisolone 40 mg once daily']"
+SHD0007,Keith,Hoover,88,Male,Central Healthcare Institute,Endocrinology,Dr. Sophia Green,2026-05-09 01:13:26.905217,2026-05-14 01:13:26.905217,Weight loss,Hyperthyroidism,['Methimazole 10 mg once daily']
+SHD0008,Jeremy,Brown,85,Male,Central Healthcare Institute,Respiratory Medicine,Dr. Olivia Taylor,2025-08-19 01:13:26.905217,2025-08-28 01:13:26.905217,Fever and productive cough,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0009,Lisa,King,84,Female,Riverside Hospital,Respiratory Medicine,Dr. Olivia Taylor,2025-10-14 01:13:26.905217,2025-10-21 01:13:26.905217,Wheezing,Asthma,['Salbutamol inhaler']
+SHD0010,Karen,Leonard,54,Female,St. Mary's Medical Center,Endocrinology,Dr. Sophia Green,2025-08-27 01:13:26.905217,2025-09-05 01:13:26.905217,High blood sugar,Diabetic Ketoacidosis,['Insulin therapy']
+SHD0011,Michael,Brady,73,Male,St. Mary's Medical Center,Cardiology,Dr. James Carter,2025-10-25 01:13:26.905217,2025-10-28 01:13:26.905217,Shortness of breath,Heart Failure,"['Furosemide 40 mg once daily', 'Lisinopril 10 mg once daily', 'Spironolactone 25 mg once daily']"
+SHD0012,Tyler,Woods,41,Male,University Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-02-25 01:13:26.905217,2026-03-05 01:13:26.905217,Wheezing,Asthma,['Salbutamol inhaler']
+SHD0013,William,Duncan,62,Male,City General Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-05-20 01:13:26.905217,2026-05-25 01:13:26.905217,Fever and productive cough,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0014,Dana,Nelson,88,Female,City General Hospital,Emergency Medicine,Dr. Ava Thompson,2025-11-30 01:13:26.905217,2025-12-07 01:13:26.905217,Fainting episode,Syncope,['No discharge medications']
+SHD0015,Patrick,Gomez,83,Male,Riverside Hospital,Endocrinology,Dr. Ethan Walker,2026-05-31 01:13:26.905217,2026-06-06 01:13:26.905217,High blood sugar,Type 2 Diabetes,['Metformin 500 mg twice daily']
+SHD0016,John,Hayes,37,Male,Central Healthcare Institute,Endocrinology,Dr. Ethan Walker,2026-07-28 01:13:26.905217,2026-08-02 01:13:26.905217,High blood sugar,Diabetic Ketoacidosis,['Insulin therapy']
+SHD0017,Bailey,Myers,85,Female,University Hospital,Neurology,Dr. David Chen,2025-09-22 01:13:26.905217,2025-10-02 01:13:26.905217,Brief loss of speech,Transient Ischemic Attack,"['Clopidogrel 75 mg once daily', 'Atorvastatin 40 mg at night']"
+SHD0018,Jasmine,Taylor,65,Female,Central Healthcare Institute,Emergency Medicine,Dr. Benjamin Hall,2026-03-27 01:13:26.905217,2026-04-06 01:13:26.905217,Pressure in the chest,Chest Pain,['Aspirin 81 mg once daily']
+SHD0019,Latoya,Hoffman,76,Female,Riverside Hospital,Emergency Medicine,Dr. Benjamin Hall,2026-05-08 01:13:26.905217,2026-05-11 01:13:26.905217,Fainting episode,Syncope,['No discharge medications']
+SHD0020,Kyle,Arnold,37,Male,Riverside Hospital,Endocrinology,Dr. Sophia Green,2026-01-31 01:13:26.905217,2026-02-02 01:13:26.905217,Weight loss,Hyperthyroidism,['Methimazole 10 mg once daily']
+SHD0021,Kelly,Smith,35,Female,City General Hospital,Respiratory Medicine,Dr. Michael Brown,2025-12-05 01:13:26.905217,2025-12-13 01:13:26.905217,Sharp chest pain,Pulmonary Embolism,['Apixaban 5 mg twice daily']
+SHD0022,Raymond,Romero,89,Male,St. Mary's Medical Center,Emergency Medicine,Dr. Ava Thompson,2026-04-23 01:13:26.905217,2026-04-30 01:13:26.905217,Generalized weakness,Acute Kidney Injury,['Supportive care']
+SHD0023,Mary,Jones,77,Female,University Hospital,Cardiology,Dr. James Carter,2025-09-02 01:13:26.905217,2025-09-09 01:13:26.905217,Irregular heartbeat,Atrial Fibrillation,"['Apixaban 5 mg twice daily', 'Metoprolol 25 mg twice daily']"
+SHD0024,Luis,Watson,74,Male,University Hospital,Emergency Medicine,Dr. Benjamin Hall,2026-07-11 01:13:26.905217,2026-07-16 01:13:26.905217,Central chest pain,Chest Pain,['Aspirin 81 mg once daily']
+SHD0025,Marvin,Dickerson,85,Male,St. Mary's Medical Center,Emergency Medicine,Dr. Ava Thompson,2026-05-06 01:13:26.905217,2026-05-11 01:13:26.905217,Confusion and fever,Sepsis,['Piperacillin-Tazobactam IV']
+SHD0026,Eric,Allen,39,Male,City General Hospital,Neurology,Dr. David Chen,2026-07-20 01:13:26.905217,2026-07-26 01:13:26.905217,Difficulty speaking,Ischemic Stroke,"['Aspirin 81 mg once daily', 'Atorvastatin 40 mg at night']"
+SHD0027,Crystal,Sanders,84,Female,St. Mary's Medical Center,Cardiology,Dr. James Carter,2025-10-26 01:13:26.905217,2025-10-29 01:13:26.905217,Sudden severe chest pain,Acute Inferior STEMI,"['Aspirin 81 mg once daily', 'Clopidogrel 75 mg once daily', 'Atorvastatin 80 mg at night']"
+SHD0028,Edward,Brewer,35,Male,St. Mary's Medical Center,Endocrinology,Dr. Ethan Walker,2026-07-14 01:13:26.905217,2026-07-22 01:13:26.905217,Vomiting and abdominal pain,Diabetic Ketoacidosis,['Insulin therapy']
+SHD0029,Jerry,Cook,71,Male,Central Healthcare Institute,Cardiology,Dr. Sarah Mitchell,2026-06-20 01:13:26.905217,2026-06-28 01:13:26.905217,Shortness of breath,Heart Failure,"['Furosemide 40 mg once daily', 'Lisinopril 10 mg once daily', 'Spironolactone 25 mg once daily']"
+SHD0030,Laura,Roberts,62,Female,University Hospital,Emergency Medicine,Dr. Ava Thompson,2025-11-05 01:13:26.905217,2025-11-11 01:13:26.905217,Reduced urine output,Acute Kidney Injury,['Supportive care']
+SHD0031,Megan,Butler,84,Female,Riverside Hospital,Neurology,Dr. David Chen,2025-10-16 01:13:26.905217,2025-10-22 01:13:26.905217,Difficulty speaking,Ischemic Stroke,"['Aspirin 81 mg once daily', 'Atorvastatin 40 mg at night']"
+SHD0032,Tiffany,Valdez,50,Female,City General Hospital,Respiratory Medicine,Dr. Michael Brown,2025-10-21 01:13:26.905217,2025-10-25 01:13:26.905217,Sudden shortness of breath,Pulmonary Embolism,['Apixaban 5 mg twice daily']
+SHD0033,Sarah,Evans,46,Female,University Hospital,Neurology,Dr. Emily Wilson,2025-10-13 01:13:26.905217,2025-10-19 01:13:26.905217,Loss of consciousness,Epilepsy,['Levetiracetam 500 mg twice daily']
+SHD0034,Carolyn,White,50,Female,Central Healthcare Institute,Cardiology,Dr. Sarah Mitchell,2026-01-04 01:13:26.905217,2026-01-06 01:13:26.905217,Severe chest discomfort,NSTEMI,"['Aspirin 81 mg once daily', 'Atorvastatin 40 mg at night', 'Metoprolol 25 mg twice daily']"
+SHD0035,Miguel,Strong,56,Male,City General Hospital,Cardiology,Dr. James Carter,2025-08-03 01:13:26.905217,2025-08-07 01:13:26.905217,Chest pain radiating to the left arm,NSTEMI,"['Aspirin 81 mg once daily', 'Atorvastatin 40 mg at night', 'Metoprolol 25 mg twice daily']"
+SHD0036,Alexander,Charles,52,Male,Riverside Hospital,Cardiology,Dr. James Carter,2026-06-22 01:13:26.905217,2026-06-26 01:13:26.905217,Chest pain on exertion,Stable Angina,"['Aspirin 81 mg once daily', 'Nitroglycerin 0.4 mg as needed']"
+SHD0037,Curtis,Kaiser,81,Male,University Hospital,Endocrinology,Dr. Ethan Walker,2026-06-20 01:13:26.905217,2026-06-27 01:13:26.905217,Excessive thirst,Type 2 Diabetes,['Metformin 500 mg twice daily']
+SHD0038,Gloria,Hernandez,30,Female,Riverside Hospital,Emergency Medicine,Dr. Benjamin Hall,2025-08-28 01:13:26.905217,2025-09-03 01:13:26.905217,Fainting episode,Syncope,['No discharge medications']
+SHD0039,Victoria,Dominguez,53,Female,City General Hospital,Cardiology,Dr. James Carter,2026-06-19 01:13:26.905217,2026-06-28 01:13:26.905217,Tightness in the chest,Stable Angina,"['Aspirin 81 mg once daily', 'Nitroglycerin 0.4 mg as needed']"
+SHD0040,Evan,Sampson,34,Male,Central Healthcare Institute,Respiratory Medicine,Dr. Olivia Taylor,2025-12-27 01:13:26.905217,2026-01-05 01:13:26.905217,Sudden shortness of breath,Pulmonary Embolism,['Apixaban 5 mg twice daily']
+SHD0041,Christine,Moore,54,Female,Riverside Hospital,Endocrinology,Dr. Sophia Green,2026-04-01 01:13:26.905217,2026-04-05 01:13:26.905217,Vomiting and abdominal pain,Diabetic Ketoacidosis,['Insulin therapy']
+SHD0042,Matthew,Gray,34,Male,City General Hospital,Cardiology,Dr. James Carter,2026-04-04 01:13:26.905217,2026-04-12 01:13:26.905217,Chest pain with sweating,Acute Inferior STEMI,"['Aspirin 81 mg once daily', 'Clopidogrel 75 mg once daily', 'Atorvastatin 80 mg at night']"
+SHD0043,Ryan,Knight,30,Male,City General Hospital,Neurology,Dr. Emily Wilson,2026-01-09 01:13:26.905217,2026-01-19 01:13:26.905217,Loss of consciousness,Epilepsy,['Levetiracetam 500 mg twice daily']
+SHD0044,Dakota,Craig,35,Male,City General Hospital,Emergency Medicine,Dr. Benjamin Hall,2026-04-03 01:13:26.905217,2026-04-06 01:13:26.905217,Generalized weakness,Acute Kidney Injury,['Supportive care']
+SHD0045,Shannon,Cherry,78,Female,Riverside Hospital,Emergency Medicine,Dr. Ava Thompson,2025-09-25 01:13:26.905217,2025-10-04 01:13:26.905217,Fainting episode,Syncope,['No discharge medications']
+SHD0046,Elizabeth,Hicks,59,Female,St. Mary's Medical Center,Emergency Medicine,Dr. Ava Thompson,2025-08-11 01:13:26.905217,2025-08-13 01:13:26.905217,Fainting episode,Syncope,['No discharge medications']
+SHD0047,Noah,Levine,50,Male,Riverside Hospital,Neurology,Dr. Emily Wilson,2025-10-06 01:13:26.905217,2025-10-15 01:13:26.905217,Loss of consciousness,Epilepsy,['Levetiracetam 500 mg twice daily']
+SHD0048,Ronald,Hammond,65,Male,City General Hospital,Cardiology,Dr. Sarah Mitchell,2026-05-03 01:13:26.905217,2026-05-08 01:13:26.905217,Sudden severe chest pain,Acute Inferior STEMI,"['Aspirin 81 mg once daily', 'Clopidogrel 75 mg once daily', 'Atorvastatin 80 mg at night']"
+SHD0049,Kelly,James,74,Female,Riverside Hospital,Respiratory Medicine,Dr. Olivia Taylor,2025-12-29 01:13:26.905217,2025-12-31 01:13:26.905217,Shortness of breath,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0050,Natalie,Moyer,36,Female,City General Hospital,Neurology,Dr. David Chen,2026-03-23 01:13:26.905217,2026-03-26 01:13:26.905217,Temporary weakness,Transient Ischemic Attack,"['Clopidogrel 75 mg once daily', 'Atorvastatin 40 mg at night']"
+SHD0051,Gregory,Evans,38,Male,City General Hospital,Neurology,Dr. Emily Wilson,2026-06-26 01:13:26.905217,2026-06-29 01:13:26.905217,Severe headache,Migraine,['Sumatriptan 50 mg as needed']
+SHD0052,Dustin,Carlson,65,Male,St. Mary's Medical Center,Cardiology,Dr. Sarah Mitchell,2025-11-25 01:13:26.905217,2025-12-03 01:13:26.905217,Leg swelling,Heart Failure,"['Furosemide 40 mg once daily', 'Lisinopril 10 mg once daily', 'Spironolactone 25 mg once daily']"
+SHD0053,Olivia,Wilson,70,Female,University Hospital,Emergency Medicine,Dr. Ava Thompson,2025-10-10 01:13:26.905217,2025-10-19 01:13:26.905217,Fainting episode,Syncope,['No discharge medications']
+SHD0054,Leslie,Alexander,56,Female,University Hospital,Emergency Medicine,Dr. Benjamin Hall,2025-08-07 01:13:26.905217,2025-08-09 01:13:26.905217,Fever and chills,Sepsis,['Piperacillin-Tazobactam IV']
+SHD0055,Ryan,Hernandez,86,Male,City General Hospital,Emergency Medicine,Dr. Ava Thompson,2025-09-25 01:13:26.905217,2025-10-03 01:13:26.905217,Reduced urine output,Acute Kidney Injury,['Supportive care']
+SHD0056,Abigail,Coleman,88,Female,Central Healthcare Institute,Respiratory Medicine,Dr. Olivia Taylor,2025-09-18 01:13:26.905217,2025-09-28 01:13:26.905217,Shortness of breath,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0057,Brandon,Trujillo,70,Male,City General Hospital,Emergency Medicine,Dr. Benjamin Hall,2025-12-23 01:13:26.911278,2026-01-02 01:13:26.911278,Loss of consciousness,Syncope,['No discharge medications']
+SHD0058,Jennifer,Clayton,87,Female,Central Healthcare Institute,Cardiology,Dr. James Carter,2025-10-11 01:13:26.911278,2025-10-20 01:13:26.911278,Sudden severe chest pain,Acute Inferior STEMI,"['Aspirin 81 mg once daily', 'Clopidogrel 75 mg once daily', 'Atorvastatin 80 mg at night']"
+SHD0059,Amanda,Bender,81,Female,University Hospital,Respiratory Medicine,Dr. Olivia Taylor,2025-08-10 01:13:26.911278,2025-08-20 01:13:26.911278,Shortness of breath,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0060,James,Wheeler,64,Male,Central Healthcare Institute,Endocrinology,Dr. Ethan Walker,2026-07-13 01:13:26.911278,2026-07-18 01:13:26.911278,High blood sugar,Type 2 Diabetes,['Metformin 500 mg twice daily']
+SHD0061,William,Cortez,65,Male,Central Healthcare Institute,Emergency Medicine,Dr. Ava Thompson,2026-03-13 01:13:26.911278,2026-03-16 01:13:26.911278,Confusion and fever,Sepsis,['Piperacillin-Tazobactam IV']
+SHD0062,Crystal,Wheeler,50,Female,City General Hospital,Respiratory Medicine,Dr. Michael Brown,2026-02-08 01:13:26.911278,2026-02-13 01:13:26.911278,Fever and productive cough,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0063,Margaret,Ramirez,89,Female,St. Mary's Medical Center,Emergency Medicine,Dr. Benjamin Hall,2026-01-11 01:13:26.912765,2026-01-17 01:13:26.912765,Central chest pain,Chest Pain,['Aspirin 81 mg once daily']
+SHD0064,Anthony,Holmes,68,Male,Riverside Hospital,Endocrinology,Dr. Ethan Walker,2026-01-17 01:13:26.912765,2026-01-22 01:13:26.912765,High blood sugar,Diabetic Ketoacidosis,['Insulin therapy']
+SHD0065,Kimberly,Kelly,78,Female,Central Healthcare Institute,Endocrinology,Dr. Ethan Walker,2026-04-29 01:13:26.912765,2026-05-06 01:13:26.912765,Excessive thirst,Type 2 Diabetes,['Metformin 500 mg twice daily']
+SHD0066,Russell,Jimenez,73,Male,University Hospital,Respiratory Medicine,Dr. Michael Brown,2025-09-01 01:13:26.912765,2025-09-07 01:13:26.912765,Difficulty breathing,Asthma,['Salbutamol inhaler']
+SHD0067,Michele,Sims,84,Female,Riverside Hospital,Neurology,Dr. David Chen,2026-06-26 01:13:26.914083,2026-07-03 01:13:26.914083,Brief loss of speech,Transient Ischemic Attack,"['Clopidogrel 75 mg once daily', 'Atorvastatin 40 mg at night']"
+SHD0068,Tracey,Garcia,72,Female,University Hospital,Respiratory Medicine,Dr. Michael Brown,2026-02-23 01:13:26.914083,2026-03-05 01:13:26.914083,Persistent cough,COPD Exacerbation,"['Salbutamol inhaler', 'Prednisolone 40 mg once daily']"
+SHD0069,Chelsea,Johnston,54,Female,University Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-04-16 01:13:26.914083,2026-04-24 01:13:26.914083,Fever and productive cough,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0070,Dylan,Payne,48,Male,University Hospital,Endocrinology,Dr. Ethan Walker,2025-08-23 01:13:26.914083,2025-08-29 01:13:26.914083,High blood sugar,Type 2 Diabetes,['Metformin 500 mg twice daily']
+SHD0071,Jason,Smith,56,Male,City General Hospital,Emergency Medicine,Dr. Ava Thompson,2026-02-06 01:13:26.914083,2026-02-13 01:13:26.914083,Reduced urine output,Acute Kidney Injury,['Supportive care']
+SHD0072,Kristine,Garcia,41,Female,St. Mary's Medical Center,Cardiology,Dr. Sarah Mitchell,2026-03-02 01:13:26.914083,2026-03-12 01:13:26.914083,Sudden severe chest pain,Acute Inferior STEMI,"['Aspirin 81 mg once daily', 'Clopidogrel 75 mg once daily', 'Atorvastatin 80 mg at night']"
+SHD0073,David,Rodriguez,31,Male,Central Healthcare Institute,Respiratory Medicine,Dr. Michael Brown,2026-05-14 01:13:26.915364,2026-05-19 01:13:26.915364,Fever and productive cough,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0074,Justin,Payne,57,Male,Riverside Hospital,Cardiology,Dr. James Carter,2025-09-26 01:13:26.915909,2025-10-03 01:13:26.915909,Palpitations,Atrial Fibrillation,"['Apixaban 5 mg twice daily', 'Metoprolol 25 mg twice daily']"
+SHD0075,Raymond,Perry,34,Male,University Hospital,Respiratory Medicine,Dr. Michael Brown,2026-06-24 01:13:26.915909,2026-07-01 01:13:26.915909,Fever and productive cough,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0076,Kimberly,Lewis,32,Female,St. Mary's Medical Center,Endocrinology,Dr. Sophia Green,2025-11-10 01:13:26.915909,2025-11-19 01:13:26.915909,High blood sugar,Diabetic Ketoacidosis,['Insulin therapy']
+SHD0077,Jeremy,Hoover,69,Male,Central Healthcare Institute,Emergency Medicine,Dr. Ava Thompson,2026-05-06 01:13:26.915909,2026-05-10 01:13:26.915909,Loss of consciousness,Syncope,['No discharge medications']
+SHD0078,Holly,Jones,76,Female,St. Mary's Medical Center,Emergency Medicine,Dr. Ava Thompson,2025-10-22 01:13:26.915909,2025-10-30 01:13:26.915909,Generalized weakness,Acute Kidney Injury,['Supportive care']
+SHD0079,Christine,White,80,Female,City General Hospital,Endocrinology,Dr. Ethan Walker,2025-09-04 01:13:26.915909,2025-09-08 01:13:26.915909,High blood sugar,Type 2 Diabetes,['Metformin 500 mg twice daily']
+SHD0080,Roger,Holt,46,Male,City General Hospital,Cardiology,Dr. James Carter,2025-11-02 01:13:26.915909,2025-11-12 01:13:26.915909,Chest pain radiating to the left arm,NSTEMI,"['Aspirin 81 mg once daily', 'Atorvastatin 40 mg at night', 'Metoprolol 25 mg twice daily']"
+SHD0081,Julia,Chen,80,Female,Riverside Hospital,Neurology,Dr. David Chen,2026-02-08 01:13:26.915909,2026-02-13 01:13:26.915909,Brief loss of speech,Transient Ischemic Attack,"['Clopidogrel 75 mg once daily', 'Atorvastatin 40 mg at night']"
+SHD0082,Amanda,Mcdonald,55,Female,City General Hospital,Endocrinology,Dr. Ethan Walker,2025-09-15 01:13:26.915909,2025-09-21 01:13:26.915909,Vomiting and abdominal pain,Diabetic Ketoacidosis,['Insulin therapy']
+SHD0083,James,Nichols,86,Male,Riverside Hospital,Neurology,Dr. Emily Wilson,2026-01-30 01:13:26.915909,2026-02-03 01:13:26.915909,Temporary weakness,Transient Ischemic Attack,"['Clopidogrel 75 mg once daily', 'Atorvastatin 40 mg at night']"
+SHD0084,Teresa,Harvey,33,Female,Riverside Hospital,Respiratory Medicine,Dr. Michael Brown,2026-02-17 01:13:26.915909,2026-02-26 01:13:26.915909,Sudden shortness of breath,Pulmonary Embolism,['Apixaban 5 mg twice daily']
+SHD0085,Ralph,Flynn,70,Male,St. Mary's Medical Center,Respiratory Medicine,Dr. Michael Brown,2025-12-30 01:13:26.917918,2026-01-08 01:13:26.917918,Shortness of breath,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0086,Kevin,Delacruz,30,Male,St. Mary's Medical Center,Respiratory Medicine,Dr. Olivia Taylor,2025-09-10 01:13:26.917918,2025-09-15 01:13:26.917918,Sudden shortness of breath,Pulmonary Embolism,['Apixaban 5 mg twice daily']
+SHD0087,Amy,Freeman,38,Female,Central Healthcare Institute,Emergency Medicine,Dr. Benjamin Hall,2026-06-07 01:13:26.917918,2026-06-12 01:13:26.917918,Loss of consciousness,Syncope,['No discharge medications']
+SHD0088,Patricia,Mccoy,88,Female,University Hospital,Emergency Medicine,Dr. Benjamin Hall,2026-03-21 01:13:26.919758,2026-03-25 01:13:26.919758,Fainting episode,Syncope,['No discharge medications']
+SHD0089,Stacey,Dixon,46,Female,St. Mary's Medical Center,Endocrinology,Dr. Ethan Walker,2025-12-27 01:13:26.919758,2025-12-30 01:13:26.919758,Vomiting and abdominal pain,Diabetic Ketoacidosis,['Insulin therapy']
+SHD0090,Anna,Carroll,89,Female,Central Healthcare Institute,Neurology,Dr. Emily Wilson,2026-04-18 01:13:26.919758,2026-04-25 01:13:26.919758,Headache with nausea,Migraine,['Sumatriptan 50 mg as needed']
+SHD0091,Sarah,Gonzalez,70,Female,University Hospital,Respiratory Medicine,Dr. Olivia Taylor,2026-02-13 01:13:26.919758,2026-02-22 01:13:26.919758,Worsening breathlessness,COPD Exacerbation,"['Salbutamol inhaler', 'Prednisolone 40 mg once daily']"
+SHD0092,Heather,Williams,46,Female,St. Mary's Medical Center,Respiratory Medicine,Dr. Olivia Taylor,2026-01-27 01:13:26.919758,2026-02-06 01:13:26.919758,Shortness of breath,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"
+SHD0093,Crystal,Garcia,43,Female,University Hospital,Cardiology,Dr. James Carter,2025-09-23 01:13:26.919758,2025-10-01 01:13:26.919758,Chest pain on exertion,Stable Angina,"['Aspirin 81 mg once daily', 'Nitroglycerin 0.4 mg as needed']"
+SHD0094,Nathan,Yang,75,Male,St. Mary's Medical Center,Neurology,Dr. David Chen,2025-08-26 01:13:26.919758,2025-09-03 01:13:26.919758,Sudden weakness on one side,Ischemic Stroke,"['Aspirin 81 mg once daily', 'Atorvastatin 40 mg at night']"
+SHD0095,Janet,Thompson,70,Female,Riverside Hospital,Cardiology,Dr. James Carter,2025-08-17 01:13:26.919758,2025-08-26 01:13:26.919758,Shortness of breath,Heart Failure,"['Furosemide 40 mg once daily', 'Lisinopril 10 mg once daily', 'Spironolactone 25 mg once daily']"
+SHD0096,Cindy,Scott,70,Female,Central Healthcare Institute,Neurology,Dr. Emily Wilson,2025-11-02 01:13:26.921949,2025-11-10 01:13:26.921949,Severe headache,Migraine,['Sumatriptan 50 mg as needed']
+SHD0097,Kathleen,Rivera,84,Female,Central Healthcare Institute,Cardiology,Dr. Sarah Mitchell,2026-03-13 01:13:26.921949,2026-03-23 01:13:26.921949,Chest pain on exertion,Stable Angina,"['Aspirin 81 mg once daily', 'Nitroglycerin 0.4 mg as needed']"
+SHD0098,Sarah,Payne,84,Female,Central Healthcare Institute,Emergency Medicine,Dr. Benjamin Hall,2026-05-20 01:13:26.921949,2026-05-25 01:13:26.921949,Generalized weakness,Acute Kidney Injury,['Supportive care']
+SHD0099,Brooke,Reed,79,Female,Riverside Hospital,Cardiology,Dr. James Carter,2026-05-21 01:13:26.921949,2026-05-27 01:13:26.921949,Tightness in the chest,Stable Angina,"['Aspirin 81 mg once daily', 'Nitroglycerin 0.4 mg as needed']"
+SHD0100,Gregory,Brown,86,Male,University Hospital,Respiratory Medicine,Dr. Michael Brown,2026-01-15 01:13:26.921949,2026-01-24 01:13:26.921949,Fever and productive cough,Pneumonia,"['Amoxicillin 500 mg three times daily', 'Azithromycin 500 mg once daily']"

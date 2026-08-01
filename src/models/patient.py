@@ -22,4 +22,7 @@ class Patient(BaseModel):
     admission_date: datetime
     discharge_date: datetime
 
+    chief_complaint: str
     primary_diagnosis: str
+
+    medications: list[str]

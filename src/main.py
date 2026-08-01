@@ -17,8 +17,9 @@ def main():
     export_to_csv(patients)
     export_to_json(patients)
 
-    # Generate one sample PDF
-    export_patient_pdf(patients[0])
+    # Generate a PDF for every patient
+    for patient in patients:
+        export_patient_pdf(patient)
 
     print("\n🎉 SHD-100 generation completed successfully!")
 
