@@ -1,5 +1,6 @@
 from src.exporters.csv_exporter import export_to_csv
 from src.exporters.json_exporter import export_to_json
+from src.exporters.pdf_exporter import export_patient_pdf
 from src.generators.dataset_generator import generate_dataset
 
 
@@ -15,6 +16,9 @@ def main():
     # Export dataset
     export_to_csv(patients)
     export_to_json(patients)
+
+    # Generate one sample PDF
+    export_patient_pdf(patients[0])
 
     print("\n🎉 SHD-100 generation completed successfully!")
 
